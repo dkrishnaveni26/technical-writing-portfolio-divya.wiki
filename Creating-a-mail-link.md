@@ -4,12 +4,8 @@ Enter the text that needs hyperlink enclosed inside square brackets ( [] ). Foll
 
 [link text](mailto: link address)
 
+> **Example:**[divyakrishnan2695@gmail.com](mailto:divyakrishnan2695@gmail.com)
 
-### Example
-
-<!---
-[divyakrishnan2695@gmail.com](mailto:divyakrishnan2695@gmail.com)
---->
 
 ### Result
 

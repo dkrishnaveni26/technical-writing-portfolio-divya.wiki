@@ -1,6 +1,6 @@
 ### Wiki
 * [Home](#home)
-* [Sample introduction page](#https://github.com/dkrishnaveni26/technical-writing-portfolio-divya/wiki/Sample-introduction-page#title-of-the-document)
+* [Sample introduction page](#Sample-introduction-page)
 * [Principles of technical writing]
 ### Technical writing
 #### Concepts

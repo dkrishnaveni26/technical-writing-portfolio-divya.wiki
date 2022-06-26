@@ -6,7 +6,10 @@ Enter the text that needs hyperlink enclosed inside square brackets ( [] ). Foll
 
 
 ### Example
-[//]: # "[divyakrishnan2695@gmail.com](mailto:divyakrishnan2695@gmail.com)" 
+
+<!---
+[divyakrishnan2695@gmail.com](mailto:divyakrishnan2695@gmail.com)
+--->
 
 ### Result
 

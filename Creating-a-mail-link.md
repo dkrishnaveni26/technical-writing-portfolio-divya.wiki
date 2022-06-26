@@ -4,10 +4,14 @@ Enter the text that needs hyperlink enclosed inside square brackets ( [] ). Foll
 
 ### Syntax
 
-[link text](mailto: link address)
+[link text](mailto:email address)
+
+### Example
+
+
 
 ### Result
 
 Outcome: [divyakrishnan2695@gmail.com](mailto:divyakrishnan2695@gmail.com)
 
-This will create a hyperlink with the given text. In this scenario (divyakrishnan2695@gmail.com). Clicking on the link will automatically redirect to mailbox.
+This creates a link that allows user to send email directly.

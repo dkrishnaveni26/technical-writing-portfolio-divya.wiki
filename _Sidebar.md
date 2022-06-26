@@ -1,7 +1,7 @@
 ### Wiki
 * [Home](home)
 * [Sample introduction page](sample-introduction-page)
-* [Principles of technical writing]
+* [Creating mail link](creating-a-mail-link)
 ### Technical writing
 #### Concepts
  

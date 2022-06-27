@@ -26,9 +26,7 @@ One of the most common reasons why a customer is unable to access EA portal is t
 	
 Below is a reference screenshot.
 
-<p align="center">
-<img src="./images/image2.jpg" alt="image2" style="width:500px;" style="height:500px;"/>
-</p>
+![image2](https://github.com/dkrishnaveni26/technical-writing-portfolio-divya/blob/main/image2.jpg)
 
 Choosing correct authentication type when logging into EA portal by following the troubleshooting steps often will fix the issue. However, below are the two possible challenges that an user can encounter when trying to follow the troubleshooting steps. 
 
@@ -44,10 +42,10 @@ In general, EA portal only accepts account with primary aliases. Consider custom
 2.	In case of multiple Microsoft accounts, ensure to have the account in EA portal added as primary alias by following the below steps:
 - Login to https://account.live.com  and select ***Your Info*** tab and click on ***Edit account info*** as highlighted below
 
-![image](./images/image3.jpg)
+![image3](https://github.com/dkrishnaveni26/technical-writing-portfolio-divya/blob/main/image3.jpg)
 - Update the account added in the EA portal as primary alias as shown below
 
-<img src="./images/image4.jpg" alt="image4" style="width:250px;" style="height:250px;"/>
+![image4](https://github.com/dkrishnaveni26/technical-writing-portfolio-divya/blob/main/image4.jpg)
 - Confirm if you can now access the EA Portal.
 	
 ### Next steps 

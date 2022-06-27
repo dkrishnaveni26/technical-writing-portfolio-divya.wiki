@@ -70,6 +70,7 @@ Below are the preliminary steps to be taken before starting the recipe:
 
 Below is an approximate estimation of the nutritional value of the recipe. This dish contains a total of ***465kcal*** *for 1 serving.*
 
+| Nutrients | Calories |
 --- | ---
 | Carbohydrates | *12g* |
 | Protein | *14.6g* |

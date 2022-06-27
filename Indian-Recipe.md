@@ -1,7 +1,6 @@
 # How to prepare Paneer Butter Masala
 
-![paneer masala](https://github.com/dkrishnaveni26/technical-writing-portfolio-divya/blob/main/paneer-masala.jpg)
-[^1]
+![paneer masala](https://github.com/dkrishnaveni26/technical-writing-portfolio-divya/blob/main/paneer-masala.jpg) 
 
 ### Table of Content
  --- 
@@ -62,7 +61,7 @@ Below are the preliminary steps to be taken before starting the recipe:
 ### Tips for best results:
 
 - Tomato is one of the key ingredients, so ensure to use red, ripe, and firm tomatoes.
-- We can always use fresh store-bought paneer, but, for best flavour and taste it is recommended to use homemade paneer. You can use [this](https://www.youtube.com/watch?v=A9bwHBikW8o) as reference[^2] for preparing homemade paneer.
+- We can always use fresh store-bought paneer, but, for best flavour and taste it is recommended to use homemade paneer. You can use [this](https://www.youtube.com/watch?v=A9bwHBikW8o) as reference for preparing homemade paneer.
 - Paneer cubes can be fried and added to the curry for extra crispness. 
 - It is recommended to use Kashmiri chilli powder for bright orangish-red colour, apart from this ripe red tomatoes also contribute towards lovely orangish-red colour.
 - Due to shortage of time if Cashews cannot be pre-soaked in water, we can replace it with finely powdered Cashews and add it when blending Tomato and Onion.
@@ -72,22 +71,18 @@ Below are the preliminary steps to be taken before starting the recipe:
 Below is an approximate estimation of the nutritional value of the recipe. This dish contains a total of ***465kcal*** *for 1 serving.*
 
 --- | ---
-Carbohydrates | *12g*
-Protein | *14.6g*
-Fat | *40.3g*
-Saturated Fat | *11g*
-Cholesterol | *48mg*
-Sodium | *859mg*
-Potassium | *296mg*
-Fibre | *2.3g*
-Sugar | *3.7g*
-Calcium | *30mg*
-Iron | *1.1mg*
+| Carbohydrates | *12g* |
+| Protein | *14.6g* |
+| Fat | *40.3g* |
+| Saturated Fat | *11g* |
+| Cholesterol | *48mg* |
+| Sodium | *859mg* |
+| Potassium | *296mg* |
+| Fibre | *2.3g* |
+| Sugar | *3.7g* |
+| Calcium | *30mg* |
+| Iron | *1.1mg* |
 
----
-#### Footnote:
 
-[^1]: Image source - Google.
-[^2]: Homemade paneer preparation video courtesy - Hebbars Kitchen
 
 	

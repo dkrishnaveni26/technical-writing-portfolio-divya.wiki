@@ -1,6 +1,6 @@
 # How to prepare Paneer Butter Masala
 
-![image](./images/paneer-masala.jpg)
+![paneer masala](https://github.com/dkrishnaveni26/technical-writing-portfolio-divya/blob/main/paneer-masala.jpg)
 [^1]
 
 ### Table of Content

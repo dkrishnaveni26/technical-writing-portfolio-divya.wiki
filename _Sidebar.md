@@ -4,5 +4,5 @@
 * [How to create a mail link](creating-a-mail-link)
 ### Troubleshooting guides
 ### General writing samples
-* Indian Recipe
+* [Indian Recipe](indian-recipe)
  

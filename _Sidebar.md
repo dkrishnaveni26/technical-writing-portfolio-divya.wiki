@@ -5,6 +5,7 @@
   * how to create table
 ### Troubleshooting guides
 * [EA invalid user access error](ea-invalid-user-access-error)
+* [Alternate option to access DFM knowledge](alternate-option-to-access-dfm-knowledge)
 ### General writing samples
 * [Indian Recipe](indian-recipe)
  

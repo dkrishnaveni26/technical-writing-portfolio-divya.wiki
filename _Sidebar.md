@@ -6,6 +6,7 @@
 ### Troubleshooting guides
 * [EA invalid user access error](ea-invalid-user-access-error)
 * [Alternate option to access DFM knowledge](alternate-option-to-access-dfm-knowledge)
+* [How to manually add a queue in Case Buddy](how-to-manually-add-a-queue-in-case-buddy)
 ### General writing samples
 * [Indian Recipe](indian-recipe)
  
